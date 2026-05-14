@@ -1,0 +1,213 @@
+constructorId,constructorRef,name,nationality,nationality_enc
+1,mclaren,McLaren,British,5
+2,bmw_sauber,BMW Sauber,German,10
+3,williams,Williams,British,5
+4,renault,Renault,French,9
+5,toro_rosso,Toro Rosso,Italian,14
+6,ferrari,Ferrari,Italian,14
+7,toyota,Toyota,Japanese,15
+8,super_aguri,Super Aguri,Japanese,15
+9,red_bull,Red Bull,Austrian,2
+10,force_india,Force India,Indian,12
+11,honda,Honda,Japanese,15
+12,spyker,Spyker,Dutch,7
+13,mf1,MF1,Russian,20
+14,spyker_mf1,Spyker MF1,Dutch,7
+15,sauber,Sauber,Swiss,23
+16,bar,BAR,British,5
+17,jordan,Jordan,Irish,13
+18,minardi,Minardi,Italian,14
+19,jaguar,Jaguar,British,5
+20,prost,Prost,French,9
+21,arrows,Arrows,British,5
+22,benetton,Benetton,Italian,14
+23,brawn,Brawn,British,5
+24,stewart,Stewart,British,5
+25,tyrrell,Tyrrell,British,5
+26,lola,Lola,British,5
+27,ligier,Ligier,French,9
+28,forti,Forti,Italian,14
+29,footwork,Footwork,British,5
+30,pacific,Pacific,British,5
+31,simtek,Simtek,British,5
+32,team_lotus,Team Lotus,British,5
+33,larrousse,Larrousse,French,9
+34,brabham,Brabham,British,5
+35,dallara,Dallara,Italian,14
+36,fondmetal,Fondmetal,Italian,14
+37,march,March,British,5
+38,moda,Andrea Moda,Italian,14
+39,ags,AGS,French,9
+40,lambo,Lambo,Italian,14
+41,leyton,Leyton House,British,5
+42,coloni,Coloni,Italian,14
+44,eurobrun,Euro Brun,Italian,14
+45,osella,Osella,Italian,14
+46,onyx,Onyx,British,5
+47,life,Life,Italian,14
+48,rial,Rial,German,10
+49,zakspeed,Zakspeed,German,10
+50,ram,RAM,British,5
+51,alfa,Alfa Romeo,Swiss,23
+52,spirit,Spirit,British,5
+53,toleman,Toleman,British,5
+54,ats,ATS,Italian,14
+55,theodore,Theodore,Hong Kong,11
+56,fittipaldi,Fittipaldi,Brazilian,4
+57,ensign,Ensign,British,5
+58,shadow,Shadow,British,5
+59,wolf,Wolf,Canadian,6
+60,merzario,Merzario,Italian,14
+61,kauhsen,Kauhsen,German,10
+62,rebaque,Rebaque,Mexican,17
+63,surtees,Surtees,British,5
+64,hesketh,Hesketh,British,5
+65,martini,Martini,French,9
+66,brm,BRM,British,5
+67,penske,Penske,American,0
+68,lec,LEC,British,5
+69,mcguire,McGuire,Australian,1
+70,boro,Boro,Dutch,7
+71,apollon,Apollon,Swiss,23
+72,kojima,Kojima,Japanese,15
+73,parnelli,Parnelli,American,0
+74,maki,Maki,Japanese,15
+75,hill,Embassy Hill,British,5
+76,lyncar,Lyncar,British,5
+77,trojan,Trojan,British,5
+78,amon,Amon,New Zealander,18
+79,token,Token,British,5
+80,iso_marlboro,Iso Marlboro,British,5
+81,tecno,Tecno,Italian,14
+82,matra,Matra,French,9
+83,politoys,Politoys,British,5
+84,connew,Connew,British,5
+85,bellasi,Bellasi,Swiss,23
+86,tomaso,De Tomaso,Italian,14
+87,cooper,Cooper,British,5
+88,eagle,Eagle,American,0
+89,lds,LDS,South African,21
+90,protos,Protos,British,5
+91,shannon,Shannon,British,5
+92,scirocco,Scirocco,British,5
+93,re,RE,Rhodesian,19
+94,brp,BRP,British,5
+95,porsche,Porsche,German,10
+96,derrington,Derrington,British,5
+97,gilby,Gilby,British,5
+98,stebro,Stebro,Canadian,6
+99,emeryson,Emeryson,British,5
+100,enb,ENB,Belgian,3
+101,jbw,JBW,British,5
+102,ferguson,Ferguson,British,5
+103,mbm,MBM,Swiss,23
+104,behra-porsche,Behra-Porsche,Italian,14
+105,maserati,Maserati,Italian,14
+106,scarab,Scarab,American,0
+107,watson,Watson,American,0
+108,epperly,Epperly,American,0
+109,phillips,Phillips,American,0
+110,lesovsky,Lesovsky,American,0
+111,trevis,Trevis,American,0
+112,meskowski,Meskowski,American,0
+113,kurtis_kraft,Kurtis Kraft,American,0
+114,kuzma,Kuzma,American,0
+115,vhristensen,Christensen,American,0
+116,ewing,Ewing,American,0
+117,aston_martin,Aston Martin,British,5
+118,vanwall,Vanwall,British,5
+119,moore,Moore,American,0
+120,dunn,Dunn,American,0
+121,elder,Elder,American,0
+122,sutton,Sutton,American,0
+123,fry,Fry,British,5
+124,tec-mec,Tec-Mec,Italian,14
+125,connaught,Connaught,British,5
+126,alta,Alta,British,5
+127,osca,OSCA,Italian,14
+128,gordini,Gordini,French,9
+129,stevens,Stevens,American,0
+130,bugatti,Bugatti,French,9
+131,mercedes,Mercedes,German,10
+132,lancia,Lancia,Italian,14
+133,hwm,HWM,British,5
+134,schroeder,Schroeder,American,0
+135,pawl,Pawl,American,0
+136,pankratz,Pankratz,American,0
+137,arzani-volpini,Arzani-Volpini,Italian,14
+138,nichels,Nichels,American,0
+139,bromme,Bromme,American,0
+140,klenk,Klenk,German,10
+141,simca,Simca,French,9
+142,turner,Turner,American,0
+143,del_roy,Del Roy,American,0
+144,veritas,Veritas,German,10
+145,bmw,BMW,German,10
+146,emw,EMW,East German,8
+147,afm,AFM,German,10
+148,frazer_nash,Frazer Nash,British,5
+149,sherman,Sherman,American,0
+150,deidt,Deidt,American,0
+151,era,ERA,British,5
+152,butterworth,Aston Butterworth,British,5
+153,cisitalia,Cisitalia,Italian,14
+154,lago,Talbot-Lago,French,9
+155,hall,Hall,American,0
+156,marchese,Marchese,American,0
+157,langley,Langley,American,0
+158,rae,Rae,American,0
+159,olson,Olson,American,0
+160,wetteroth,Wetteroth,American,0
+161,adams,Adams,American,0
+162,snowberger,Snowberger,American,0
+163,milano,Milano,Italian,14
+164,hrt,HRT,Spanish,22
+167,cooper-maserati,Cooper-Maserati,British,5
+166,virgin,Virgin,British,5
+168,cooper-osca,Cooper-OSCA,British,5
+169,cooper-borgward,Cooper-Borgward,British,5
+170,cooper-climax,Cooper-Climax,British,5
+171,cooper-castellotti,Cooper-Castellotti,British,5
+172,lotus-climax,Lotus-Climax,British,5
+173,lotus-maserati,Lotus-Maserati,British,5
+174,de_tomaso-osca,De Tomaso-Osca,Italian,14
+175,de_tomaso-alfa_romeo,De Tomaso-Alfa Romeo,Italian,14
+176,lotus-brm,Lotus-BRM,British,5
+177,lotus-borgward,Lotus-Borgward,British,5
+178,cooper-alfa_romeo,Cooper-Alfa Romeo,British,5
+179,de_tomaso-ferrari,De Tomaso-Ferrari,Italian,14
+180,lotus-ford,Lotus-Ford,British,5
+181,brabham-brm,Brabham-BRM,British,5
+182,brabham-ford,Brabham-Ford,British,5
+183,brabham-climax,Brabham-Climax,British,5
+184,lds-climax,LDS-Climax,South African,21
+185,lds-alfa_romeo,LDS-Alfa Romeo,South African,21
+186,cooper-ford,Cooper-Ford,British,5
+187,mclaren-ford,McLaren-Ford,British,5
+188,mclaren-seren,McLaren-Serenissima,British,5
+189,eagle-climax,Eagle-Climax,American,0
+190,eagle-weslake,Eagle-Weslake,American,0
+191,brabham-repco,Brabham-Repco,British,5
+192,cooper-ferrari,Cooper-Ferrari,British,5
+193,cooper-ats,Cooper-ATS,British,5
+194,mclaren-brm,McLaren-BRM,British,5
+195,cooper-brm,Cooper-BRM,British,5
+196,matra-ford,Matra-Ford,French,9
+197,brm-ford,BRM-Ford,British,5
+198,mclaren-alfa_romeo,McLaren-Alfa Romeo,British,5
+199,march-alfa_romeo,March-Alfa Romeo,British,5
+200,march-ford,March-Ford,British,5
+201,lotus-pw,Lotus-Pratt &amp; Whitney,British,5
+202,shadow-ford,Shadow-Ford,British,5
+203,shadow-matra,Shadow-Matra,British,5
+204,brabham-alfa_romeo,Brabham-Alfa Romeo,British,5
+205,lotus_racing,Lotus,Malaysian,16
+206,marussia,Marussia,Russian,20
+207,caterham,Caterham,Malaysian,16
+208,lotus_f1,Lotus F1,British,5
+209,manor,Manor Marussia,British,5
+210,haas,Haas F1 Team,American,0
+211,racing_point,Racing Point,British,5
+213,alphatauri,AlphaTauri,Italian,14
+214,alpine,Alpine F1 Team,French,9
+215,rb,RB F1 Team,Italian,14

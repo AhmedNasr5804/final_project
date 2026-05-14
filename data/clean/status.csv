@@ -1,0 +1,140 @@
+statusId,status,status_category,status_category_enc
+1,Finished,Finished,2
+2,Disqualified,Disqualified,1
+3,Accident,Accident,0
+4,Collision,Accident,0
+5,Engine,Mechanical Failure,3
+6,Gearbox,Mechanical Failure,3
+7,Transmission,Mechanical Failure,3
+8,Clutch,Mechanical Failure,3
+9,Hydraulics,Mechanical Failure,3
+10,Electrical,Mechanical Failure,3
+11,+1 Lap,Other,4
+12,+2 Laps,Other,4
+13,+3 Laps,Other,4
+14,+4 Laps,Other,4
+15,+5 Laps,Other,4
+16,+6 Laps,Other,4
+17,+7 Laps,Other,4
+18,+8 Laps,Other,4
+19,+9 Laps,Other,4
+20,Spun off,Accident,0
+21,Radiator,Mechanical Failure,3
+22,Suspension,Mechanical Failure,3
+23,Brakes,Mechanical Failure,3
+24,Differential,Mechanical Failure,3
+25,Overheating,Mechanical Failure,3
+26,Mechanical,Mechanical Failure,3
+27,Tyre,Mechanical Failure,3
+28,Driver Seat,Other,4
+29,Puncture,Other,4
+30,Driveshaft,Mechanical Failure,3
+31,Retired,Withdrew/DNQ,5
+32,Fuel pressure,Mechanical Failure,3
+33,Front wing,Mechanical Failure,3
+34,Water pressure,Mechanical Failure,3
+35,Refuelling,Mechanical Failure,3
+36,Wheel,Mechanical Failure,3
+37,Throttle,Mechanical Failure,3
+38,Steering,Other,4
+39,Technical,Other,4
+40,Electronics,Mechanical Failure,3
+41,Broken wing,Mechanical Failure,3
+42,Heat shield fire,Mechanical Failure,3
+43,Exhaust,Mechanical Failure,3
+44,Oil leak,Mechanical Failure,3
+45,+11 Laps,Other,4
+46,Wheel rim,Mechanical Failure,3
+47,Water leak,Mechanical Failure,3
+48,Fuel pump,Mechanical Failure,3
+49,Track rod,Other,4
+50,+17 Laps,Other,4
+51,Oil pressure,Mechanical Failure,3
+128,+42 Laps,Other,4
+53,+13 Laps,Other,4
+54,Withdrew,Withdrew/DNQ,5
+55,+12 Laps,Other,4
+56,Engine fire,Mechanical Failure,3
+129,Engine misfire,Mechanical Failure,3
+58,+26 Laps,Other,4
+59,Tyre puncture,Mechanical Failure,3
+60,Out of fuel,Mechanical Failure,3
+61,Wheel nut,Mechanical Failure,3
+62,Not classified,Withdrew/DNQ,5
+63,Pneumatics,Mechanical Failure,3
+64,Handling,Other,4
+65,Rear wing,Mechanical Failure,3
+66,Fire,Mechanical Failure,3
+67,Wheel bearing,Mechanical Failure,3
+68,Physical,Other,4
+69,Fuel system,Mechanical Failure,3
+70,Oil line,Mechanical Failure,3
+71,Fuel rig,Mechanical Failure,3
+72,Launch control,Other,4
+73,Injured,Other,4
+74,Fuel,Mechanical Failure,3
+75,Power loss,Mechanical Failure,3
+76,Vibrations,Other,4
+77,107% Rule,Other,4
+78,Safety,Other,4
+79,Drivetrain,Other,4
+80,Ignition,Other,4
+81,Did not qualify,Withdrew/DNQ,5
+82,Injury,Other,4
+83,Chassis,Other,4
+84,Battery,Mechanical Failure,3
+85,Stalled,Other,4
+86,Halfshaft,Other,4
+87,Crankshaft,Other,4
+88,+10 Laps,Other,4
+89,Safety concerns,Other,4
+90,Not restarted,Other,4
+91,Alternator,Mechanical Failure,3
+92,Underweight,Other,4
+93,Safety belt,Other,4
+94,Oil pump,Mechanical Failure,3
+95,Fuel leak,Mechanical Failure,3
+96,Excluded,Disqualified,1
+97,Did not prequalify,Other,4
+98,Injection,Other,4
+99,Distributor,Other,4
+100,Driver unwell,Other,4
+101,Turbo,Mechanical Failure,3
+102,CV joint,Other,4
+103,Water pump,Mechanical Failure,3
+104,Fatal accident,Accident,0
+105,Spark plugs,Other,4
+106,Fuel pipe,Mechanical Failure,3
+107,Eye injury,Other,4
+108,Oil pipe,Mechanical Failure,3
+109,Axle,Other,4
+110,Water pipe,Mechanical Failure,3
+111,+14 Laps,Other,4
+112,+15 Laps,Other,4
+113,+25 Laps,Other,4
+114,+18 Laps,Other,4
+115,+22 Laps,Other,4
+116,+16 Laps,Other,4
+117,+24 Laps,Other,4
+118,+29 Laps,Other,4
+119,+23 Laps,Other,4
+120,+21 Laps,Other,4
+121,Magneto,Other,4
+122,+44 Laps,Other,4
+123,+30 Laps,Other,4
+124,+19 Laps,Other,4
+125,+46 Laps,Other,4
+126,Supercharger,Other,4
+127,+20 Laps,Other,4
+130,Collision damage,Accident,0
+131,Power Unit,Mechanical Failure,3
+132,ERS,Other,4
+133,+49 Laps,Other,4
+134,+38 Laps,Other,4
+135,Brake duct,Other,4
+136,Seat,Other,4
+137,Damage,Accident,0
+138,Debris,Other,4
+139,Illness,Other,4
+140,Undertray,Other,4
+141,Cooling system,Other,4
